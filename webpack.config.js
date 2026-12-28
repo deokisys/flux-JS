@@ -3,8 +3,8 @@ const MiniCssExtractPlugin = require('mini-css-extract-plugin');
 
 module.exports = {
     // enntry file
-    // - sass가 존재할경우 entry: ['@babel/polyfill', './main.js', './main.scss'],
-    entry: ['@babel/polyfill', './main.js'],
+    // - sass가 존재할경우 entry: ['core-js/stable', 'regenerator-runtime/runtime', './main.js', './main.scss'],
+    entry: ['core-js/stable', 'regenerator-runtime/runtime', './main.js'],
     // 컴파일 + 번들링된 js 파일이 저장될 경로와 이름 지정
     output: {
         path: path.resolve(__dirname, 'dist/js'),
@@ -26,7 +26,7 @@ module.exports = {
                     loader: 'babel-loader',
                     options: {
                         presets: ['@babel/preset-env'],
-                        plugins: ['@babel/plugin-proposal-class-properties']
+                        plugins: ['@babel/plugin-transform-class-properties']
                     }
                 }
             },
@@ -35,7 +35,7 @@ module.exports = {
                 use: [
                     MiniCssExtractPlugin.loader,
                     'css-loader',// translates CSS into CommonJS
-                    'sass-loader'// compiles Sass to CSS, using Node Sass by default
+                    'sass-loader'// compiles Sass to CSS, using Dart Sass
                 ],
                 exclude: /node_modules/
             }

@@ -4,8 +4,9 @@
   "description": "설명",
   "main": "index.js",
   "scripts": {
-    "build": "webpack -w",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "webpack",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "watch": "webpack --watch"
   },
   "repository": {
     "type": "git",
@@ -19,22 +20,25 @@
   },
   "homepage": "https://github.com/deokisys/JS-webpack-babel#readme",
   "devDependencies": {
-    "@babel/cli": "^7.8.4",
-    "@babel/core": "^7.8.4",
-    "@babel/plugin-proposal-class-properties": "^7.8.3",
-    "@babel/preset-env": "^7.8.4",
-    "babel-loader": "^8.0.6",
-    "css-loader": "^3.4.2",
-    "mini-css-extract-plugin": "^0.9.0",
-    "node-sass": "^4.13.1",
-    "sass-loader": "^8.0.2",
-    "style-loader": "^1.0.0",
-    "webpack": "^4.41.5",
-    "webpack-cli": "^3.3.10",
-    "webpack-dev-server": "^3.10.2"
+    "@babel/cli": "^7.29.20",
+    "@babel/core": "^7.29.21",
+    "@babel/plugin-transform-class-properties": "^7.29.17",
+    "@babel/preset-env": "^7.29.20",
+    "babel-loader": "^10.1.1",
+    "css-loader": "^7.1.5",
+    "mini-css-extract-plugin": "^2.10.2",
+    "sass": "^1.109.0",
+    "sass-loader": "^16.0.8",
+    "style-loader": "^4.0.0",
+    "webpack": "^5.114.4",
+    "webpack-cli": "^8.0.0",
+    "webpack-dev-server": "^6.4.1"
   },
   "dependencies": {
-    "@babel/polyfill": "^7.8.3",
-    "node-gyp": "^6.1.0"
+    "core-js": "^3.52.0",
+    "regenerator-runtime": "^0.14.1"
+  },
+  "engines": {
+    "node": ">=22.18.0"
   }
 }
